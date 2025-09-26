@@ -1,0 +1,12 @@
+{
+  "python.debugger.justMyCode": false,
+  "files.exclude": {
+    ".venv-3.11": true,
+    ".venv": true,
+    "venv": true,
+    "ENV": true,
+    "env": true,
+    "env.bak": true,
+    "venv.bak": true
+  }
+}

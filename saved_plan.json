@@ -1,0 +1,15 @@
+[
+  {
+    "action": "goto",
+    "args": {
+      "url": "https://www.google.com"
+    }
+  },
+  {
+    "action": "type",
+    "args": {
+      "selector": "[name='q']",
+      "value": "OpenAI"
+    }
+  }
+]
